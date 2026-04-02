@@ -1,2 +1,2 @@
-# Conector1.5
-Version 1.5
+# ImagenesFirma
+Version 1.0
